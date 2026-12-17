@@ -1,4 +1,1 @@
-# tonydosreis.github.io
-my personal website
-
-This will be my personal website, currently a work in progress.
+# Tony Reis — Portfolio\n\nA responsive static portfolio. Open `index.html` locally or publish the folder with GitHub Pages. Update the contact email and verify project descriptions before publishing.\n
