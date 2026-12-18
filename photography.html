@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bird Photography — Tony Reis</title>
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.photo-intro{padding:100px 12vw 65px;border-bottom:1px solid var(--line)}
+.photo-intro .eyebrow{color:var(--accent)}
+.photo-intro h1{font-size:clamp(48px,6vw,76px);letter-spacing:-3px;margin:25px 0 18px}
+.photo-intro p{max-width:600px;color:var(--muted);font-size:15px;line-height:1.8}
+.photo-gallery{padding:65px 12vw 110px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.photo-card{margin:0;border:1px solid var(--line);padding:12px;background:#f8f7f2}
+.photo-card a{display:block;overflow:hidden;background:#e7e8e1}
+.photo-card img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .35s}
+.photo-card a:hover img{transform:scale(1.025)}
+.photo-card figcaption{padding:13px 3px 3px;display:flex;justify-content:space-between;gap:12px;color:var(--muted);font:9px 'DM Mono',monospace;letter-spacing:.7px}
+.photo-card figcaption span:first-child{color:var(--ink)}
+.photo-back{padding:0 12vw 70px}
+@media(max-width:760px){.photo-intro{padding:75px 7vw 50px}.photo-gallery{padding:40px 7vw 75px;grid-template-columns:1fr;gap:18px}.photo-back{padding:0 7vw 55px}}
+</style>
+</head>
+<body>
+<header class="nav"><a class="brand" href="index.html">TR<span>.</span></a><nav><a href="index.html#about">About</a><a href="index.html#experience">Experience</a><a href="index.html#projects">Projects</a><a href="photography.html">Photography</a><a href="index.html#contact">Contact</a></nav><a class="nav-cta" href="mailto:">Get in touch ↗</a></header>
+<main>
+<section class="photo-intro">
+<div class="eyebrow"><span class="dot"></span> OUT IN THE FIELD</div>
+<h1>Bird <em>photography.</em></h1>
+<p>A growing collection of bird photographs. I’ll be adding more images and details from the places I’ve visited over time.</p>
+</section>
+<section class="photo-gallery" aria-label="Bird photography gallery">
+<figure class="photo-card"><a href="assets/birds/DSCN5281.webp" target="_blank" rel="noopener noreferrer"><img src="assets/birds/DSCN5281.webp" alt="Bird photograph — hummingbird perched on a branch" loading="eager"></a><figcaption><span>Hummingbird</span><span>PHOTO 01</span></figcaption></figure>
+<figure class="photo-card"><a href="assets/birds/DSCN5281.webp" target="_blank" rel="noopener noreferrer"><img src="assets/birds/DSCN5281.webp" alt="Bird photograph — hummingbird perched on a branch" loading="eager"></a><figcaption><span>Hummingbird</span><span>PHOTO 02</span></figcaption></figure>
+<figure class="photo-card"><a href="assets/birds/DSCN5281.webp" target="_blank" rel="noopener noreferrer"><img src="assets/birds/DSCN5281.webp" alt="Bird photograph — hummingbird perched on a branch" loading="lazy"></a><figcaption><span>Hummingbird</span><span>PHOTO 03</span></figcaption></figure>
+<figure class="photo-card"><a href="assets/birds/DSCN5281.webp" target="_blank" rel="noopener noreferrer"><img src="assets/birds/DSCN5281.webp" alt="Bird photograph — hummingbird perched on a branch" loading="lazy"></a><figcaption><span>Hummingbird</span><span>PHOTO 04</span></figcaption></figure>
+<figure class="photo-card"><a href="assets/birds/DSCN5281.webp" target="_blank" rel="noopener noreferrer"><img src="assets/birds/DSCN5281.webp" alt="Bird photograph — hummingbird perched on a branch" loading="lazy"></a><figcaption><span>Hummingbird</span><span>PHOTO 05</span></figcaption></figure>
+<figure class="photo-card"><a href="assets/birds/DSCN5281.webp" target="_blank" rel="noopener noreferrer"><img src="assets/birds/DSCN5281.webp" alt="Bird photograph — hummingbird perched on a branch" loading="lazy"></a><figcaption><span>Hummingbird</span><span>PHOTO 06</span></figcaption></figure>
+</section>
+<div class="photo-back"><a class="secondary" href="index.html">← Back to the portfolio</a></div>
+</main>
+<footer><span>© 2026 TONY REIS</span><span>BUILT WITH CURIOSITY.</span><a href="#">BACK TO TOP ↑</a></footer>
+</body></html>
